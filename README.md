@@ -1,4 +1,4 @@
-# 🟩 Wordle Türkçe
+# Wordle Türkçe
 
 ![CI](https://github.com/Yusuf-Bayraktar/wordle_by_ysuf/actions/workflows/ci.yml/badge.svg)
 ![Latest Release](https://img.shields.io/github/v/release/Yusuf-Bayraktar/wordle_by_ysuf)
@@ -9,13 +9,13 @@ Popüler kelime bulma oyunu Wordle'ın zengin Türkçe sözlük altyapısı ve m
 
 ---
 
-## 🎯 Projenin Amacı
+## Projenin Amacı
 
 Wordle Türkçe; oyuncuların kelime dağarcığını test ederken eğlenceli ve akıcı bir deneyim sunmayı amaçlar. Türkçe'nin kendine özgü harf yapısını (`İ/I`, `Ğ`, `Ş`, `Ç`, `Ö`, `Ü`) ve dil kurallarını tam anlamıyla destekleyen, harf değerlendirme mantığı standart kurallara dayanan, modern ve sade bir masaüstü kelime oyunu oluşturmak projenin temel hedefidir.
 
 ---
 
-## ✨ Özellikler
+## Özellikler
 
 - **Zengin Türkçe Sözlük:** 14.000'den fazla 5 harfli geçerli kelime havuzu ve özenle filtrelenmiş hedef kelimeler.
 - **Kusursuz Türkçe Karakter Desteği:** Türkçe büyük-küçük harf kurallarına (`ı/I`, `i/İ`) tam uyum.
@@ -30,19 +30,19 @@ Wordle Türkçe; oyuncuların kelime dağarcığını test ederken eğlenceli ve
 
 ---
 
-## 🕹️ Nasıl Oynanır?
+## Nasıl Oynanır?
 
 1. Hedef, rastgele seçilen **5 harfli gizli kelimeyi 6 denemede** bulmaktır.
 2. Her tahmin geçerli 5 harfli bir Türkçe kelime olmalıdır.
 3. Tahmininizi yazıp **ENTER** tuşuna bastığınızda harf kutularının renkleri ipucu verir:
-   - 🟩 **Yeşil:** Harf kelimede var ve doğru konumda.
-   - 🟨 **Sarı:** Harf kelimede var ancak farklı bir konumda.
-   - ⬛ **Gri:** Harf kelimede hiç yer almıyor.
+   - **Yeşil:** Harf kelimede var ve doğru konumda.
+   - **Sarı:** Harf kelimede var ancak farklı bir konumda.
+   - **Gri:** Harf kelimede hiç yer almıyor.
 4. Klavyenizdeki tuş renklerini takip ederek sonraki tahminlerinizi stratejik olarak yapabilirsiniz.
 
 ---
 
-## 🚀 Kurulum
+## Kurulum
 
 ### Gereksinimler
 - **Python 3.12** veya üzeri
@@ -63,7 +63,7 @@ Wordle Türkçe; oyuncuların kelime dağarcığını test ederken eğlenceli ve
 
 ---
 
-## 🎮 Kullanım
+## Kullanım
 
 Oyunu başlatmak için terminalinizde şu komutu çalıştırmanız yeterlidir:
 
@@ -78,6 +78,6 @@ uv run python -m wordle
 
 ---
 
-## 📌 Sonuç
+## Sonuç
 
 Wordle Türkçe; temiz kod prensiplerine uygun, genişletilebilir ve hem klavyeden hem fareyle rahatça oynanabilen keyifli bir masaüstü oyun deneyimi sunar.
